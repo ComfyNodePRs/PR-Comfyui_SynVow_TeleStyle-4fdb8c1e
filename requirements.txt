@@ -1,0 +1,13 @@
+transformers>=4.57.3
+diffusers>=0.36.0
+pillow
+decord
+opencv-python
+safetensors
+omegaconf
+einops
+SentencePiece
+accelerate
+peft>=0.17.0
+ftfy
+regex
